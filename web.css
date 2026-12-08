@@ -55,12 +55,12 @@ h1 { font-size: 30px; line-height: 1.15; letter-spacing: -.8px; margin: 0 0 18px
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; }
 .chips li { font-size: 13px; font-weight: 600; color: var(--chip-fg); background: var(--chip-bg); border: 1.5px solid var(--chip-line);
             border-radius: 999px; padding: 3px 11px; }
-/* odznaky obchodů vedle sebe ve stejné výšce, volné místo kolem = 1/4 výšky (Google); App Store vždy první, černý a bez
-   efektu při najetí (Apple) – s data-ios a hidden se odkryje až po vydání v App Store */
+/* odznaky obchodů vedle sebe ve stejné výšce, volné místo kolem = 1/4 výšky (Google); App Store vždy první a černý;
+   oba bez efektu při najetí – Apple animaci odznaku zakazuje a mají se chovat stejně;
+   s data-ios a hidden se App Store odkryje až po vydání */
 .badges { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
 .badge { display: block; }
-.badge img { display: block; height: 46px; transition: transform .15s ease, filter .15s ease; }
-.badge.gp:hover img, .badge.gp:focus-visible img { transform: translateY(-2px); filter: drop-shadow(0 8px 16px rgba(0,40,25,.28)); }
+.badge img { display: block; height: 46px; }
 /* štítek „iOS – připravujeme“ místo odznaku App Store, dokud aplikace nevyjde (Apple dovoluje odznak jen u aplikace ke stažení);
    bez loga a grafiky Apple, po vydání smazat a odkrýt data-ios */
 .soon { display: inline-flex; align-items: center; height: 46px; padding: 0 16px; border: 1.5px dashed var(--chip-line);
